@@ -1,8 +1,8 @@
 <h1 align="center">Galuh Fajar Panjalu</h1>
 
 <p align="center">
-  <b>Full Stack Developer</b> · React · Next.js · Nuxt · Go · Node.js<br/>
-  Building production web platforms for enterprise, commerce, and agritech in Indonesia
+  <b>Software Developer · Frontend Specialist</b><br/>
+  Building production web applications for digital banking, enterprise telco, and SaaS in Indonesia
 </p>
 
 <p align="center">
@@ -12,20 +12,75 @@
   <img src="https://img.shields.io/badge/Based%20in-Indonesia-6B7280?style=flat-square" alt="Indonesia"/>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Experience-4%2B%20years-1F2937?style=flat-square" alt="4+ years"/>
+  <img src="https://img.shields.io/badge/Production%20apps-15%2B-1F2937?style=flat-square" alt="15+ production apps"/>
+  <img src="https://img.shields.io/badge/Industries-Banking%20·%20Telco%20·%20SaaS%20·%20IoT-1F2937?style=flat-square" alt="Industries"/>
+</p>
+
 ---
 
 ## About
 
-I'm a full stack developer with **4+ years of professional experience** shipping web and mobile applications, currently a Software Developer at **INDICO, a Telkomsel subsidiary**, where I work on the company's digital ecosystem products.
+I'm a frontend-focused full stack developer with **4+ years of experience** and **15+ applications shipped to production**. I currently build internal banking platforms at **Bank Raya**, after several years on enterprise products at **INDICO, a Telkomsel subsidiary**.
 
-My day-to-day sits across the stack: React/Next.js and Nuxt on the frontend, Go (Gin) and Node.js on the backend, PostgreSQL underneath. I care about code that the next engineer can read, interfaces that stay fast on real devices, and APIs that behave predictably.
+Most of my work is in React, Next.js, Nuxt, and TypeScript. When a feature needs it, I go down the stack too: REST and gRPC services in Go (Gin) and Node.js, PostgreSQL and MySQL, and IoT telemetry.
 
-I came to software from a law degree, which shaped how I work: read the requirements closely, ask about the edge cases early, and write things down.
+What I care about:
+- **Frontend architecture** that stays maintainable as products and teams grow
+- **Reliability** in systems people depend on: role-based access, careful bug resolution, no surprises in production
+- **Performance and UX** that hold up on real devices, not just in demos
 
-**Currently**
-- Building platform features for INDICO's enterprise and agritech products
-- Deepening my Go backend and system design practice
-- Open to conversations about full stack and frontend-leaning roles
+---
+
+## Experience
+
+**Software Developer · Bank Raya** — *2025 – present*
+- Build internal banking applications with Next.js, TypeScript, and Tailwind CSS, integrated with internal banking APIs.
+- Products span financial administration, document and correspondence management, risk management, insurance, and card reporting.
+
+**Software Developer · INDICO (Telkomsel subsidiary)** — *2023 – 2025*
+- Built and maintained web platforms across INDICO's ecosystem: commerce, marketing, payments, vouchers, and digital farming.
+- Worked across React, Next.js, and Go (Gin), including full stack ownership on DFE ONE and Indiana.
+
+**Frontend Developer · ACSA (Adyatma Cendekia Sinergi Abadi)** — *2022 – 2024*
+- Delivered web and mobile apps with React, Vue, Next.js, and Flutter for e-learning, e-commerce, and CMS products.
+
+---
+
+## Selected Work
+
+### Banking · Bank Raya
+| Project | Description |
+| --- | --- |
+| **RayaFIN** | Financial tracking and management for the Financial Administration Management (FAM) division |
+| **Rayapos** | Integrated mail and document logistics, digitizing official correspondence workflows |
+| **Raya IRMS** | Integrated risk management: operational risk assessment, monitoring, and regulatory compliance |
+| **Raya RIMA** | Insurance management for policies, asset protection monitoring, and claims |
+| **Raya WBS** | Card reporting: problem-card handling, card inventory, and operational data reconciliation |
+
+<sub>Next.js · TypeScript · Tailwind CSS · internal banking APIs</sub>
+
+### Enterprise Telco · INDICO / Telkomsel
+| Project | Description | Stack |
+| --- | --- | --- |
+| **DFE ONE** | Digital farming ecosystem with separate office and field environments, RBAC, and real-time IoT data | React · Go |
+| **Indiana** | Voucher, product, and client management with secure batch upload | Next.js · Go |
+| **Bayarsekaligus** | Telkomsel installment payments with billing and refund modules | React |
+| **TerusLaris** | Commerce platform with product and digital transaction management | Next.js · React |
+| **Engage** | Marketing solution for user account personalization | React |
+| **On-premous** | Transaction dashboard with real-time insights and filtering | React |
+
+### SaaS & Independent Products
+| Project | Description | Stack |
+| --- | --- | --- |
+| **LetsTrack** | E-commerce analytics and attribution across Shopify and WooCommerce. Full stack and product engineering. | Nuxt 4 · TypeScript |
+| **CekStatus** | SaaS for service businesses: customers track service progress with a unique order number | Nuxt 3 · Drizzle · MySQL |
+| **Matholek** | Open-source super app for schools and pesantren, covering administration, academics, and finance | Nuxt |
+
+Also: **Mustaka** and **Adacara** (open source), and **AJARI**, **PAKE KTP**, and **Chikufarm** at ACSA.
+
+> Most of this work lives in private company repositories. Details and case studies are on my [portfolio](https://galuh-panjalu.vercel.app/id/works), and I'm happy to walk through architecture on request.
 
 ---
 
@@ -33,50 +88,11 @@ I came to software from a law degree, which shaped how I work: read the requirem
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white) ![Vue](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) |
-| **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=go&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white) ![Vue](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
+| **Backend** | ![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=go&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white) ![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black) |
 | **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=flat-square&logo=supabase&logoColor=3ECF8E) ![Firebase](https://img.shields.io/badge/Firebase-1C1C1C?style=flat-square&logo=firebase&logoColor=FFCA28) |
-| **Tooling** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
-
----
-
-## Experience
-
-**Software Developer · INDICO (Telkomsel subsidiary)** — *2023 – present*
-- Build responsive, scalable web applications with React, Next.js, Node.js, and Go (Gin).
-- Contribute to INDICO's digital ecosystem platforms: Commerce, Engage, Datahub, and Digital.
-- Write unit tests and keep shared codebases maintainable across cross-functional teams.
-
-**Frontend Developer · ACSA (Adyatma Cendekia Sinergi Abadi)** — *2022 – 2024*
-- Delivered web and mobile apps with React, Vue, Next.js, and Flutter.
-- Integrated frontends with backend APIs for e-learning, e-commerce, and CMS products.
-
----
-
-## Selected Work
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **DFE ONE** · INDICO | Unified platform for agriculture and livestock digitalization: magic-link and OTP auth with role-based access, master data management, a mobile view for field workers, and real-time IoT data. | React · Go |
-| **TerusLaris** · INDICO | Commerce platform with a points-based digital wallet, transaction management, category listings, and an API gateway for merchants. | Next.js · React |
-| **LetsTrack** | Multi-channel analytics with Shopify and WooCommerce integrations, ad revenue attribution, and role-based access. Built end to end. | Nuxt · Full stack |
-| **Cek Status** | Multi-tenant order tracking and merchant dashboard with notifications, analytics, and billing. Built end to end. | Nuxt · Full stack |
-| **Matholek** | School and pesantren management suite: administration, academics, finance, admissions (PSB), assets, and student discipline. | Nuxt · Full stack |
-
-Earlier builds include **Mustaka** (event ticketing), **Adacara** and **ACSA Ajari** (online courses), **PAKE KTP** (traditional market commerce), and **Chikufarm** (livestock management).
-
-> Most of this work lives in private client and company repositories. Happy to walk through architecture and code samples on request.
-
----
-
-## Education
-
-**Bachelor of Islamic Family Law** · Institut Agama Islam Negeri (IAIN) Ponorogo — *2018 – 2022*
-GPA 3.44, graduated with honors
-
-**Languages:** Indonesian (native), English (professional working)
+| **Cloud & Tools** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-1E1E1E?style=flat-square&logo=figma&logoColor=F24E1E) |
 
 ---
 
@@ -90,5 +106,5 @@ GPA 3.44, graduated with honors
 ---
 
 <p align="center">
-  Open to collaboration and full stack roles. The fastest way to reach me is <a href="mailto:galuh.panjalu2000@gmail.com">email</a> or <a href="https://www.linkedin.com/in/galuh-fajar-panjalu-a175b0236/">LinkedIn</a>.
+  Open to collaboration. Reach me by <a href="mailto:galuh.panjalu2000@gmail.com">email</a> or on <a href="https://www.linkedin.com/in/galuh-fajar-panjalu-a175b0236/">LinkedIn</a>.
 </p>
